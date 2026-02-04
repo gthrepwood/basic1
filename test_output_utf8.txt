@@ -1,0 +1,224 @@
+﻿Initialized native services in: C:\Users\crown\.gradle\native
+Initialized jansi services in: C:\Users\crown\.gradle\native
+The client will now receive all logging from the daemon (pid: 17916). The daemon log file: C:\Users\crown\.gradle\daemon\9.3.0\daemon-17916.out.log
+Starting 20th build in daemon [uptime: 14 mins 4.725 secs, performance: 100%, GC rate: 0.00/s, heap usage: 0% of 512 MiB, non-heap usage: 42% of 384 MiB]
+Using 8 worker leases.
+Operational build model parameters: {requiresToolingModels=false, parallelProjectExecution=false, configureOnDemand=false, configurationCache=false, configurationCacheParallelStore=false, configurationCacheParallelLoad=true, isolatedProjects=false, parallelProjectConfiguration=false, intermediateModelCache=false, parallelToolingApiActions=false, invalidateCoupledProjects=false, modelAsProjectDependency=false, resilientModelBuilding=false}
+Now considering [D:\java\dev\demo] as hierarchies to watch
+Watching the file system is configured to be enabled if available
+File system watching is active
+Starting Build
+Settings evaluated using settings file 'D:\java\dev\demo\settings.gradle.kts'.
+Projects loaded. Root project using build file 'D:\java\dev\demo\build.gradle.kts'.
+Included projects: [root project 'demo']
+
+> Configure project :
+Evaluating root project 'demo' using build file 'D:\java\dev\demo\build.gradle.kts'.
+Resolved plugin [id: 'org.gradle.java']
+Resolved plugin [id: 'org.springframework.boot', version: '4.0.2']
+Resolved plugin [id: 'io.spring.dependency-management', version: '1.1.7']
+Applying dependency management to configuration 'annotationProcessor' in project 'demo'
+Applying dependency management to configuration 'apiElements' in project 'demo'
+Applying dependency management to configuration 'archives' in project 'demo'
+Applying dependency management to configuration 'bootArchives' in project 'demo'
+Applying dependency management to configuration 'compileClasspath' in project 'demo'
+Applying dependency management to configuration 'compileOnly' in project 'demo'
+Applying dependency management to configuration 'default' in project 'demo'
+Applying dependency management to configuration 'developmentOnly' in project 'demo'
+Applying dependency management to configuration 'implementation' in project 'demo'
+Applying dependency management to configuration 'mainSourceElements' in project 'demo'
+Applying dependency management to configuration 'productionRuntimeClasspath' in project 'demo'
+Applying dependency management to configuration 'runtimeClasspath' in project 'demo'
+Applying dependency management to configuration 'runtimeElements' in project 'demo'
+Applying dependency management to configuration 'runtimeOnly' in project 'demo'
+Applying dependency management to configuration 'testAndDevelopmentOnly' in project 'demo'
+Applying dependency management to configuration 'testAnnotationProcessor' in project 'demo'
+Applying dependency management to configuration 'testCompileClasspath' in project 'demo'
+Applying dependency management to configuration 'testCompileOnly' in project 'demo'
+Applying dependency management to configuration 'testImplementation' in project 'demo'
+Applying dependency management to configuration 'testResultsElementsForTest' in project 'demo'
+Applying dependency management to configuration 'testRuntimeClasspath' in project 'demo'
+Applying dependency management to configuration 'testRuntimeOnly' in project 'demo'
+All projects evaluated.
+Task name matched 'clean'
+Task name matched 'test'
+Selected primary task 'clean' from project :
+Selected primary task 'test' from project :
+Resolving global dependency management for project 'demo'
+Excluding []
+Excluding []
+Excluding []
+Excluding []
+Excluding []
+Excluding []
+Tasks to be executed: [task ':clean', task ':compileJava', task ':processResources', task ':classes', task ':compileTestJava', task ':processTestResources', task ':testClasses', task ':test']
+Tasks that were excluded: []
+Resolve mutations for :clean (Thread[#1997,Execution worker,5,main]) started.
+:clean (Thread[#1997,Execution worker,5,main]) started.
+destroyer locations for task group 0 (Thread[#1996,included builds,5,main]) started.
+
+> Task :clean
+Caching disabled for task ':clean' because:
+  Build cache is disabled
+Task ':clean' is not up-to-date because:
+  Task has not declared any outputs despite executing actions.
+Resolve mutations for :compileJava (Thread[#1997,Execution worker,5,main]) started.
+:compileJava (Thread[#1997,Execution worker,5,main]) started.
+
+> Task :compileJava
+Custom actions are attached to task ':compileJava'.
+Caching disabled for task ':compileJava' because:
+  Build cache is disabled
+Task ':compileJava' is not up-to-date because:
+  Output property 'destinationDirectory' file D:\java\dev\demo\build\classes\java\main has been removed.
+  Output property 'destinationDirectory' file D:\java\dev\demo\build\classes\java\main\com has been removed.
+  Output property 'destinationDirectory' file D:\java\dev\demo\build\classes\java\main\com\example has been removed.
+  and more...
+The input changes require a full rebuild for incremental task ':compileJava'.
+Compilation mode: in-process compilation
+Full recompilation is required because no incremental change information is available. This is usually caused by clean builds or changing compiler arguments.
+Compiling with toolchain 'D:\java\jdk-25.0.2'.
+Compiling with JDK Java compiler API.
+Class dependency analysis for incremental compilation took 0.004 secs.
+Created classpath snapshot for incremental compilation in 0.017 secs.
+Resolve mutations for :processResources (Thread[#1997,Execution worker,5,main]) started.
+:processResources (Thread[#1997,Execution worker,5,main]) started.
+
+> Task :processResources
+Caching disabled for task ':processResources' because:
+  Build cache is disabled
+  Not worth caching
+Task ':processResources' is not up-to-date because:
+  Output property 'destinationDir' file D:\java\dev\demo\build\resources\main has been removed.
+  Output property 'destinationDir' file D:\java\dev\demo\build\resources\main\application.properties has been removed.
+  Output property 'destinationDir' file D:\java\dev\demo\build\resources\main\static has been removed.
+  and more...
+Resolve mutations for :classes (Thread[#1997,Execution worker,5,main]) started.
+:classes (Thread[#1997,Execution worker,5,main]) started.
+
+> Task :classes
+Skipping task ':classes' as it has no actions.
+Resolve mutations for :compileTestJava (Thread[#1997,Execution worker,5,main]) started.
+:compileTestJava (Thread[#1997,Execution worker,5,main]) started.
+
+> Task :compileTestJava
+Custom actions are attached to task ':compileTestJava'.
+Caching disabled for task ':compileTestJava' because:
+  Build cache is disabled
+Task ':compileTestJava' is not up-to-date because:
+  Output property 'destinationDirectory' file D:\java\dev\demo\build\classes\java\test has been removed.
+  Output property 'destinationDirectory' file D:\java\dev\demo\build\classes\java\test\com has been removed.
+  Output property 'destinationDirectory' file D:\java\dev\demo\build\classes\java\test\com\example has been removed.
+  and more...
+The input changes require a full rebuild for incremental task ':compileTestJava'.
+Compilation mode: in-process compilation
+Full recompilation is required because no incremental change information is available. This is usually caused by clean builds or changing compiler arguments.
+Compiling with toolchain 'D:\java\jdk-25.0.2'.
+Compiling with JDK Java compiler API.
+Class dependency analysis for incremental compilation took 0.009 secs.
+Created classpath snapshot for incremental compilation in 0.013 secs.
+Resolve mutations for :processTestResources (Thread[#1997,Execution worker,5,main]) started.
+:processTestResources (Thread[#1997,Execution worker,5,main]) started.
+
+> Task :processTestResources NO-SOURCE
+Skipping task ':processTestResources' as it has no source files and no previous output files.
+Resolve mutations for :testClasses (Thread[#1997,Execution worker,5,main]) started.
+:testClasses (Thread[#2003,Execution worker Thread 7,5,main]) started.
+
+> Task :testClasses
+Skipping task ':testClasses' as it has no actions.
+Resolve mutations for :test (Thread[#2003,Execution worker Thread 7,5,main]) started.
+:test (Thread[#2003,Execution worker Thread 7,5,main]) started.
+Gradle Test Executor 4 started executing tests.
+
+> Task :test
+Caching disabled for task ':test' because:
+  Build cache is disabled
+Task ':test' is not up-to-date because:
+  Output property 'binaryResultsDirectory' file D:\java\dev\demo\build\test-results\test\binary has been removed.
+  Output property 'binaryResultsDirectory' file D:\java\dev\demo\build\test-results\test\binary\output-events.bin has been removed.
+  Output property 'binaryResultsDirectory' file D:\java\dev\demo\build\test-results\test\binary\results-generic.bin has been removed.
+  and more...
+Starting process 'Gradle Test Executor 4'. Working directory: D:\java\dev\demo Command: D:\java\jdk-25.0.2\bin\java.exe -Dorg.gradle.internal.worker.tmpdir=D:\java\dev\demo\build\tmp\test\work @C:\Users\crown\.gradle\.tmp\gradle-worker-classpath13636649668208667365txt -Xmx512m -Dfile.encoding=UTF-8 -Duser.country=US -Duser.language=en -Duser.variant -ea worker.org.gradle.process.internal.worker.GradleWorkerMain 'Gradle Test Executor 4'
+Successfully started process 'Gradle Test Executor 4'
+
+DemoApplicationTests STANDARD_OUT
+    23:08:54.379 [Test worker] INFO org.springframework.test.context.support.AnnotationConfigContextLoaderUtils -- Could not detect default configuration classes for test class [com.example.demo.DemoApplicationTests]: DemoApplicationTests does not declare any static, non-private, non-final, nested classes annotated with @Configuration.
+    23:08:54.515 [Test worker] INFO org.springframework.boot.test.context.SpringBootTestContextBootstrapper -- Found @SpringBootConfiguration com.example.demo.DemoApplication for test class com.example.demo.DemoApplicationTests
+
+      .   ____          _            __ _ _
+     /\\ / ___'_ __ _ _(_)_ __  __ _ \ \ \ \
+    ( ( )\___ | '_ | '_| | '_ \/ _` | \ \ \ \
+     \\/  ___)| |_)| | | | | || (_| |  ) ) ) )
+      '  |____| .__|_| |_|_| |_\__, | / / / /
+     =========|_|==============|___/=/_/_/_/
+
+     :: Spring Boot ::                (v4.0.2)
+
+    2026-02-03T23:08:54.959+01:00  INFO 20044 --- [demo] [    Test worker] com.example.demo.DemoApplicationTests    : Starting DemoApplicationTests using Java 25.0.2 with PID 20044 (started by crown in D:\java\dev\demo)
+    2026-02-03T23:08:54.962+01:00  INFO 20044 --- [demo] [    Test worker] com.example.demo.DemoApplicationTests    : No active profile set, falling back to 1 default profile: "default"
+    2026-02-03T23:08:56.309+01:00  INFO 20044 --- [demo] [    Test worker] com.example.demo.DemoApplicationTests    : Started DemoApplicationTests in 1.629 seconds (process running for 3.023)
+
+DemoApplicationTests > contextLoads() STANDARD_ERROR
+    Mockito is currently self-attaching to enable the inline-mock-maker. This will no longer work in future releases of the JDK. Please add Mockito as an agent to your build as described in Mockito's documentation: https://javadoc.io/doc/org.mockito/mockito-core/latest/org.mockito/org/mockito/Mockito.html#0.3
+    WARNING: A Java agent has been loaded dynamically (C:\Users\crown\.gradle\caches\modules-2\files-2.1\net.bytebuddy\byte-buddy-agent\1.17.8\f09415827a71be7ed621c7bd02550678f28bc81c\byte-buddy-agent-1.17.8.jar)
+    WARNING: If a serviceability tool is in use, please run with -XX:+EnableDynamicAgentLoading to hide this warning
+    WARNING: If a serviceability tool is not in use, please run with -Djdk.instrument.traceUsage for more information
+    WARNING: Dynamic loading of agents will be disallowed by default in a future release
+
+./gradlew : OpenJDK 64-Bit Server VM warning: Sharing is 
+only supported for boot loader classes because bootstrap 
+classpath has been appended
+At line:1 char:38
++ ... /java/jdk-25.0.2"; ./gradlew clean test --info > 
+test_output.txt 2>&1
++                        
+~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+    + CategoryInfo          : NotSpecified: (OpenJDK 64-Bi 
+   t ...s been appended:String) [], RemoteException
+    + FullyQualifiedErrorId : NativeCommandError
+ 
+
+> Task :test
+
+TimeControllerPlaywrightTest STANDARD_OUT
+    2026-02-03T23:08:56.954+01:00  INFO 20044 --- [demo] [    Test worker] t.c.s.AnnotationConfigContextLoaderUtils : Could not detect default configuration classes for test class [com.example.demo.TimeControllerPlaywrightTest]: TimeControllerPlaywrightTest does not declare any static, non-private, non-final, nested classes annotated with @Configuration.
+    2026-02-03T23:08:56.957+01:00  INFO 20044 --- [demo] [    Test worker] .b.t.c.SpringBootTestContextBootstrapper : Found @SpringBootConfiguration com.example.demo.DemoApplication for test class com.example.demo.TimeControllerPlaywrightTest
+
+      .   ____          _            __ _ _
+     /\\ / ___'_ __ _ _(_)_ __  __ _ \ \ \ \
+    ( ( )\___ | '_ | '_| | '_ \/ _` | \ \ \ \
+     \\/  ___)| |_)| | | | | || (_| |  ) ) ) )
+      '  |____| .__|_| |_|_| |_\__, | / / / /
+     =========|_|==============|___/=/_/_/_/
+
+     :: Spring Boot ::                (v4.0.2)
+
+    2026-02-03T23:09:05.288+01:00  INFO 20044 --- [demo] [    Test worker] c.e.demo.TimeControllerPlaywrightTest    : Starting TimeControllerPlaywrightTest using Java 25.0.2 with PID 20044 (started by crown in D:\java\dev\demo)
+    2026-02-03T23:09:05.289+01:00  INFO 20044 --- [demo] [    Test worker] c.e.demo.TimeControllerPlaywrightTest    : No active profile set, falling back to 1 default profile: "default"
+    2026-02-03T23:09:05.580+01:00  INFO 20044 --- [demo] [    Test worker] o.s.boot.tomcat.TomcatWebServer          : Tomcat initialized with port 0 (http)
+    2026-02-03T23:09:05.595+01:00  INFO 20044 --- [demo] [    Test worker] o.apache.catalina.core.StandardService   : Starting service [Tomcat]
+    2026-02-03T23:09:05.596+01:00  INFO 20044 --- [demo] [    Test worker] o.apache.catalina.core.StandardEngine    : Starting Servlet engine: [Apache Tomcat/11.0.15]
+    2026-02-03T23:09:05.647+01:00  INFO 20044 --- [demo] [    Test worker] b.w.c.s.WebApplicationContextInitializer : Root WebApplicationContext: initialization completed in 354 ms
+    2026-02-03T23:09:05.933+01:00  INFO 20044 --- [demo] [    Test worker] o.s.boot.tomcat.TomcatWebServer          : Tomcat started on port 58512 (http) with context path '/'
+    2026-02-03T23:09:05.937+01:00  INFO 20044 --- [demo] [    Test worker] c.e.demo.TimeControllerPlaywrightTest    : Started TimeControllerPlaywrightTest in 0.699 seconds (process running for 12.651)
+
+TimeControllerPlaywrightTest > shouldReturnCurrentTime() STANDARD_OUT
+    2026-02-03T23:09:06.097+01:00  INFO 20044 --- [demo] [o-auto-1-exec-1] o.a.c.c.C.[Tomcat].[localhost].[/]       : Initializing Spring DispatcherServlet 'dispatcherServlet'
+    2026-02-03T23:09:06.097+01:00  INFO 20044 --- [demo] [o-auto-1-exec-1] o.s.web.servlet.DispatcherServlet        : Initializing Servlet 'dispatcherServlet'
+    2026-02-03T23:09:06.098+01:00  INFO 20044 --- [demo] [o-auto-1-exec-1] o.s.web.servlet.DispatcherServlet        : Completed initialization in 1 ms
+    Time content: 2026-02-03T23:09:06.1336019
+
+Gradle Test Executor 4 finished executing tests.
+2026-02-03T23:09:06.298+01:00  INFO 20044 --- [demo] [ionShutdownHook] o.s.boot.tomcat.GracefulShutdown         : Commencing graceful shutdown. Waiting for active requests to complete
+2026-02-03T23:09:06.303+01:00  INFO 20044 --- [demo] [tomcat-shutdown] o.s.boot.tomcat.GracefulShutdown         : Graceful shutdown complete
+
+> Task :test
+Generating HTML test report...
+Finished generating test html results (0.019 secs) into: D:\java\dev\demo\build\reports\tests\test
+Finished generating test XML results (0.002 secs) into: D:\java\dev\demo\build\test-results\test
+
+BUILD SUCCESSFUL in 16s
+5 actionable tasks: 5 executed
+Watched directory hierarchies: [D:\java\dev\demo]
+Consider enabling configuration cache to speed up this build: https://docs.gradle.org/9.3.0/userguide/configuration_cache_enabling.html
